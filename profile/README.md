@@ -2,7 +2,7 @@
 
 **Structure for text and data — things you can query and govern afterwards.**
 
-Four projects, one problem stated four ways: the world's knowledge arrives as prose, as exports, as dictionaries, and as rows. None of it is addressable. Each project below turns one of those forms into something with identity, provenance and a query surface — and none of them guesses when it cannot ground a claim.
+Three projects, one problem stated three ways: the world's knowledge arrives as prose, as exports, and as dictionaries. None of it is addressable. Each project below turns one of those forms into something with identity, provenance and a query surface — and none of them guesses when it cannot ground a claim.
 
 ---
 
@@ -10,7 +10,6 @@ Four projects, one problem stated four ways: the world's knowledge arrives as pr
 
 | | What it does |
 |---|---|
-| **[ledbetter-data-pump](https://github.com/SymbolGroundingFramework/ledbetter-data-pump)** | A YAML-driven data movement engine. Postgres → Parquet/CSV, partitioned workers, checkpointed so a killed job resumes without duplicating or losing rows. Rust. |
 | **[prose-to-sql](https://github.com/SymbolGroundingFramework/prose-to-sql)** | A compiler from free prose into normalised SQL data. One clause becomes one claim, with its source span attached, so a correction names a row rather than a paragraph. |
 | **[ledbetter-workbench](https://github.com/SymbolGroundingFramework/ledbetter-workbench)** | An ontology workbench. Files in, model out — find the ontology already present in your data, then govern it. Local-first; never connects, never holds credentials. |
 | **[synapedia](https://github.com/SymbolGroundingFramework/synapedia)** | A public dictionary. Seven million senses bootstrapped from WordNet, Wiktionary and Wikipedia, each with a canonical address and a disambiguating microgloss. |
