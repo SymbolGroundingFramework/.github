@@ -20,9 +20,9 @@ Three projects, one problem stated three ways: the world's knowledge arrives as 
 
 The book is **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf)** — 246 pages arguing that the *predication* is the atomic unit of meaning: a verb with its participants, its qualifications and its source. Prose and database rows both compile into one ledger of claims in third normal form — a court reporter, not a verdict.
 
-The book, and the document that frames it:
+Two documents:
 
-- **[THE SYNAPSE (PDF)](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)** — 246 pages
+- **[THE SYNAPSE (PDF)](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)** — the book, 246 pages
 - **[This Architecture Is Yours](https://github.com/SymbolGroundingFramework/sgf/blob/main/THIS_ARCHITECTURE_IS_YOURS.md)** — what is public domain, what is licensed, and why
 
 ## Licensing
