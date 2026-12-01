@@ -18,12 +18,11 @@ Three projects, one problem stated three ways: the world's knowledge arrives as 
 
 **SGF — the Symbol Grounding Framework** — is the theory the projects serve: a claim is a *predication*, stored as one predicate at the hub, its participants on spokes, dimensions on the rim, and the source span beneath. One claim in one place, so a correction has something to name.
 
-The book is **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf)** — 246 pages on the smallest thing that can be wrong, and what follows from making it the unit.
+The book is **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf)** — 246 pages arguing that the *predication* is the atomic unit of meaning: a verb with its participants, its qualifications and its source. Prose and database rows both compile into one ledger of claims in third normal form — a court reporter, not a verdict.
 
-If you want the argument in five minutes rather than two hundred and fifty pages, start with the extraction, then the book:
+The book, and the document that frames it:
 
-- **[The Synapse — an extraction](https://github.com/SymbolGroundingFramework/sgf/blob/main/THE_SYNAPSE.md)**
-- **[THE SYNAPSE (PDF)](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)**
+- **[THE SYNAPSE (PDF)](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)** — 246 pages
 - **[This Architecture Is Yours](https://github.com/SymbolGroundingFramework/sgf/blob/main/THIS_ARCHITECTURE_IS_YOURS.md)** — what is public domain, what is licensed, and why
 
 ## Licensing
