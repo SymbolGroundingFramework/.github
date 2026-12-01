@@ -1,36 +1,45 @@
 # Symbol Grounding Framework
 
-**Structure for text and data — things you can query and govern afterwards.**
+**SGF is one framework, not five projects.**
 
-A knowledge graph is only as good as what it can defend. These four projects and one book take that seriously: they treat the **claim**, not the sentence and not the triple, as the unit of meaning — and keep every claim attached to the source that produced it.
+What holds it together is a single logical structure — **the synapse** — and a single container — **the UMS**. Everything below is a part of the framework, not a neighbouring product.
 
-## The stack
+## The framework, in one paragraph
 
-Five layers, from argument to artifact. None of them requires the others, but they are designed to fit.
+SGF organises meaning around the **predication**: a verb with its participants, the qualifications that make it a claim rather than a relation, and the span of source text that licenses it. Stored, that structure is the **synapse** — a predicate at the hub, participants on the spokes, the saying on the rim, the source span as the axle. Its container is the **UMS**, the Unified Meaning Substrate: a ledger in third normal form, canonical for *interpretation records*, not for facts.
 
-| Layer | Project | What it contributes |
-|---|---|---|
-| **The argument** | [THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf) *(book)* | Why the predication, not the sentence, is the unit of meaning — and what follows from making it one |
-| **The discipline** | [knowledge-graph-design-patterns](https://github.com/SymbolGroundingFramework/knowledge-graph-design-patterns) | Thirty distinctions a graph must preserve to stand behind its answers |
-| **The vocabulary** | [synapedia](https://github.com/SymbolGroundingFramework/synapedia) | 7.6 million senses, each with an address that disambiguates it from its lemma-mates |
-| **The compiler** | [prose-to-sql](https://github.com/SymbolGroundingFramework/prose-to-sql) | Documents in, claims out — compiled into the UMS, a ledger in third normal form |
-| **The ontology** | [ledbetter-workbench](https://github.com/SymbolGroundingFramework/ledbetter-workbench) | The ontology a company already has, recovered from its own files |
+That is the whole idea. A claim is never a value. What someone said, under what force, on what evidence, kept where a correction can land on it alone.
 
-## How they fit
+## One container, two intakes, many projections
 
-**The compiler needs addresses.** When `prose-to-sql` reconciles a term it does not invent an identifier — it retrieves candidates from **Synapedia**, whose canonical IDs put the sense inside the address (`bank.water_land_edge.noun`, `bank.financial_business.noun`, `bank.aeronautic_maneuver.verb`). What the compiler produces is the **UMS**: a ledger of claims in third normal form, canonical for interpretation records rather than for facts.
+```
+  operational / tabular sources ──[ adapter + descriptor ]──┐
+                                                            ├──▶  UMS  ──▶  projections  ──▶  consumers
+  documents, essays, transcripts ──[ prose compiler ]───────┘     (3NF)         Neo4j, Stardog,
+                                                                    ▲              warehouse, report
+                                                        ontology ───┘        blueprints
+                                                   (Ledbetter Workbench)     (30 patterns)
+                                                                    ▲
+                                                          addresses (Synapedia)
+```
 
-**The ledger needs a vocabulary with authority.** `ledbetter-workbench` reads DDL, application code, stored procedures, documentation, tickets and email, and reconstructs the ontology the organisation already has — evidence-backed candidates, each citing the file, line and quote it came from. It hands over a UMS descriptor, so the model a graph is governed by and the claims it holds come from the same place.
+The UMS occupies the only quadrant where the predicate is **free** — a new verb costs a row, not a migration — and the commitment is **surfaced** — holder, force, time and defeat stored with the claim. It is the only place a row and a sentence take the same record type. That is what *unified* means here: not everything in one pool, but one record type for two intakes.
 
-**Every step needs a test.** `knowledge-graph-design-patterns` sets out what must survive: source basis, identity, evidence, authority, conflict, time, correction, projection, proof — with the query that uses each and the guard that proves the guard can fire.
+## The parts, and what each one is for
 
-**And all of it needs a reason.** *THE SYNAPSE* is the argument the engineering serves.
+| Project | Its part in SGF |
+|---|---|
+| **[synapedia](https://github.com/SymbolGroundingFramework/synapedia)** | **The addresses.** 7.6 million senses, each with a canonical ID that puts the meaning inside the identifier — `bank.water_land_edge.noun` / `bank.financial_business.noun`. Without it, every system keys on the lemma string and riverbanks merge with financial institutions. |
+| **[prose-to-sql](https://github.com/SymbolGroundingFramework/prose-to-sql)** | **The document intake.** Compiles prose into predications and lands them in the UMS. *(A second intake reads tabular sources through a descriptor; it lives inside this repository today.)* |
+| **[ledbetter-workbench](https://github.com/SymbolGroundingFramework/ledbetter-workbench)** | **The ontology.** Recovers the model a company already has from its DDL, code, stored procedures, docs, tickets and email — so the graph reasons from authority rather than assumption. |
+| **[knowledge-graph-design-patterns](https://github.com/SymbolGroundingFramework/knowledge-graph-design-patterns)** | **The projection blueprints.** Thirty patterns for landing a claim in Neo4j, RDF, TypeDB or SQL — each with the query that uses it and the guard that proves the guard can fire. A projection must declare what it dropped. |
+| **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf)** | **The argument.** The book the other four serve. |
 
 ## The book
 
 **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)** — 246 pages, 26 chapters in six parts, foreword by Sowmya Kandregula. Free PDF.
 
-Its thesis: the predication — a verb with its participants, its qualifications and its source — is the atomic unit of meaning. Prose and database rows both compile into one ledger of claims in third normal form. The ledger is a court reporter, not a verdict.
+It argues three claims separately, with three evidential standards — a philosophical conjecture, an **architectural thesis** (which is what the book actually argues), and an empirical thesis — and every chapter ends with a **refutation**: the condition under which that chapter would be wrong. Where the support is thin, it says so.
 
 **[This Architecture Is Yours](https://github.com/SymbolGroundingFramework/sgf/blob/main/THIS_ARCHITECTURE_IS_YOURS.md)** — what is public domain, what is licensed, and why.
 
