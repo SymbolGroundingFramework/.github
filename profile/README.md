@@ -13,6 +13,7 @@ Three projects, one problem stated three ways: the world's knowledge arrives as 
 | **[prose-to-sql](https://github.com/SymbolGroundingFramework/prose-to-sql)** | A compiler from free prose into normalised SQL data. One clause becomes one claim, with its source span attached, so a correction names a row rather than a paragraph. |
 | **[ledbetter-workbench](https://github.com/SymbolGroundingFramework/ledbetter-workbench)** | An ontology workbench. Files in, model out — find the ontology already present in your data, then govern it. Local-first; never connects, never holds credentials. |
 | **[synapedia](https://github.com/SymbolGroundingFramework/synapedia)** | A public dictionary. Seven million senses bootstrapped from WordNet, Wiktionary and Wikipedia, each with a canonical address and a disambiguating microgloss. |
+| **[knowledge-graph-design-patterns](https://github.com/SymbolGroundingFramework/knowledge-graph-design-patterns)** | Thirty patterns for building knowledge graphs that can defend their answers — claim structure, identity and grounding, evidence and authority, time and lifecycle, projection and explanation, operation and proof. |
 
 ## The architecture behind them
 
