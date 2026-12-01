@@ -16,11 +16,11 @@ Three projects, one problem stated three ways: the world's knowledge arrives as 
 
 ## The architecture behind them
 
-**SGF — the Symbol Grounding Framework** — is the theory the projects serve: a claim is a *predication*, stored as one predicate at the hub, its participants on spokes, eight dimensions on the rim, and the source span beneath. One claim in one place, so a correction has something to name.
+**SGF — the Symbol Grounding Framework** — is the theory the projects serve: a claim is a *predication*, stored as one predicate at the hub, its participants on spokes, dimensions on the rim, and the source span beneath. One claim in one place, so a correction has something to name.
 
-The book is **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf)** — 614 pages on why the sentence is the wrong unit of representation and what replaces it.
+The book is **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf)** — 246 pages on the smallest thing that can be wrong, and what follows from making it the unit.
 
-If you want the argument in five minutes rather than six hundred pages, start with the extraction, then the book:
+If you want the argument in five minutes rather than two hundred and fifty pages, start with the extraction, then the book:
 
 - **[The Synapse — an extraction](https://github.com/SymbolGroundingFramework/sgf/blob/main/THE_SYNAPSE.md)**
 - **[THE SYNAPSE (PDF)](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)**
