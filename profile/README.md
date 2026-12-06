@@ -35,6 +35,13 @@ The UMS occupies the only quadrant where the predicate is **free** — a new ver
 | **[knowledge-graph-design-patterns](https://github.com/SymbolGroundingFramework/knowledge-graph-design-patterns)** | **The projection blueprints.** Thirty patterns for landing a claim in Neo4j, RDF, TypeDB or SQL — each with the query that uses it and the guard that proves the guard can fire. A projection must declare what it dropped. |
 | **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf)** | **The argument.** The book the other four serve. |
 
+## Also here, but not part of the framework
+
+**[code-factory](https://github.com/SymbolGroundingFramework/code-factory)** — a local, specification-driven software factory, adjacent to SGF rather than a layer of it.
+
+You give it a folder of **intent** documents. It reconstructs the requirements, derives the normative obligations and the architecture, plans a dependency-ordered tranche sequence, generates tests and code, runs them, repairs failures within a bounded number of attempts, and reports **what was actually verified** — as evidence to inspect, not as a guarantee.
+
+It belongs on this page for one reason: it holds itself to the same discipline. Its own README says generated tests are frequently wrong and that an independent acceptance suite you author yourself is the only honest gate. Refusing to overclaim what a build proved is SGF's problem at one level down — there it is a claim, here it is an artefact.
 ## The book
 
 **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)** — 246 pages, 26 chapters in six parts, foreword by Sowmya Kandregula. Free PDF.
