@@ -42,6 +42,12 @@ The UMS occupies the only quadrant where the predicate is **free** — a new ver
 You give it a folder of **intent** documents. It reconstructs the requirements, derives the normative obligations and the architecture, plans a dependency-ordered tranche sequence, generates tests and code, runs them, repairs failures within a bounded number of attempts, and reports **what was actually verified** — as evidence to inspect, not as a guarantee.
 
 It belongs on this page for one reason: it holds itself to the same discipline. Its own README says generated tests are frequently wrong and that an independent acceptance suite you author yourself is the only honest gate. Refusing to overclaim what a build proved is SGF's problem at one level down — there it is a claim, here it is an artefact.
+
+**[agent-handoff-laboratory](https://github.com/SymbolGroundingFramework/agent-handoff-laboratory)** — a research design for discovering what agents actually need to say to each other.
+
+An agent boundary carries instructions, observations, state, evidence, commitments — and the receiver may need a complete account, a small sufficient summary, a verified handle, or nothing at all. The design asks which of those it actually needs, and whether an **independently invented** representation beats an equally optimised conventional handoff. The laboratory is the deliverable; a superior language is a possible result, not an acceptance condition.
+
+It is here for the same reason as the factory: it is built to survive its own negative results. Two tracks keep a cost finding from suppressing the invention research, and keep a promising language from being mistaken for a saving. It states plainly that SGF and Synapse stay independent of it — neither a prerequisite nor an evaluation authority.
 ## The book
 
 **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)** — 246 pages, 26 chapters in six parts, foreword by Sowmya Kandregula. Free PDF.
