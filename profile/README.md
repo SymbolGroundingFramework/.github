@@ -48,6 +48,12 @@ It belongs on this page for one reason: it holds itself to the same discipline. 
 An agent boundary carries instructions, observations, state, evidence, commitments — and the receiver may need a complete account, a small sufficient summary, a verified handle, or nothing at all. The design asks which of those it actually needs, and whether an **independently invented** representation beats an equally optimised conventional handoff. The laboratory is the deliverable; a superior language is a possible result, not an acceptance condition.
 
 It is here for the same reason as the factory: it is built to survive its own negative results. Two tracks keep a cost finding from suppressing the invention research, and keep a promising language from being mistaken for a saving. It states plainly that SGF and Synapse stay independent of it — neither a prerequisite nor an evaluation authority.
+
+**[open-customer-resolution-platform](https://github.com/SymbolGroundingFramework/open-customer-resolution-platform)** — a local-first, safety-gated customer resolution reference architecture.
+
+An AI agent and voice or chat channels **propose**; a deterministic Action Gateway is the only path to a business effect. Money requires a fresh step-up and an on-screen, payload-bound consent. An unknown outcome keeps its liability rather than expiring it. Imported content from a partner chatbot is recorded as *reported*, never as instruction. The model holds no business credentials and cannot write.
+
+It is published with its evidence rather than its claims: 183 tests, an independent evaluator oracle that never imports the application, and a release record that states what is *not* verified as plainly as what is. Synthetic data only — no real payments, identities or carrier networks.
 ## The book
 
 **[THE SYNAPSE](https://github.com/SymbolGroundingFramework/sgf/blob/main/books/SYNAPSE.pdf)** — 246 pages, 26 chapters in six parts, foreword by Sowmya Kandregula. Free PDF.
